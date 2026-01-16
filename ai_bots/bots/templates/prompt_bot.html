@@ -1,0 +1,13 @@
+<h2>Smart Prompt Designer Bot</h2>
+
+<form method="post">
+  {% csrf_token %}
+  <input type="text" name="topic" placeholder="Enter topic">
+  <button type="submit">Generate</button>
+</form>
+
+<h4>Output 1:</h4>
+<p>{{ output1 }}</p>
+
+<h4>Output 2:</h4>
+<p>{{ output2 }}</p>

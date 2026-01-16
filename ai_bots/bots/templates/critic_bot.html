@@ -1,0 +1,10 @@
+<h2>AI Output Critic Bot</h2>
+
+<form method="post">
+  {% csrf_token %}
+  <textarea name="answer" placeholder="Paste AI answer"></textarea>
+  <br>
+  <button type="submit">Evaluate</button>
+</form>
+
+<p><b>Result:</b> {{ result }}</p>

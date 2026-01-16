@@ -1,0 +1,10 @@
+<h2>AI Study Buddy Bot</h2>
+
+<form method="post">
+  {% csrf_token %}
+  <label>Enter your doubt:</label><br>
+  <input type="text" name="doubt" placeholder="Eg: What is Python?">
+  <button type="submit">Ask</button>
+</form>
+
+<p><b>Answer:</b> {{ response }}</p>
